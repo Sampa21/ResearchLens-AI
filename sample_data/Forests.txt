@@ -1,0 +1,2 @@
+Synthetic demonstration document. Unpublished.
+The machine learning experiment compares logistic regression with a random forest. Logistic regression uses a linear decision boundary. The random forest combines votes from decision trees. We split records by patient before fitting either classifier to avoid leakage. The forest missed fewer cases on the validation split. A single clinic limits generalisation.

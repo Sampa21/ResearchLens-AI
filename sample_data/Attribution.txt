@@ -1,0 +1,2 @@
+Synthetic demonstration document. Unpublished.
+SHAP assigns feature contributions relative to a baseline using ideas from cooperative game theory. LIME fits a simple surrogate near one prediction by weighting perturbed examples by proximity. We repeated LIME with different random seeds. Its rankings varied across runs. Correlated features complicate interpretation of both methods.

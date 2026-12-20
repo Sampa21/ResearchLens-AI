@@ -1,0 +1,2 @@
+Synthetic demonstration document. Unpublished.
+Classification evaluation used precision, recall and F1. Precision is true positives divided by all predicted positives. Recall is true positives divided by all actual positives. F1 is the harmonic mean of precision and recall. For rare positives, accuracy can hide missed cases. The review prioritised recall when missed cases were costly.

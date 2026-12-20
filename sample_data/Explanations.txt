@@ -1,0 +1,2 @@
+Synthetic demonstration document. Unpublished.
+Explainable AI helps reviewers audit model decisions. Global explanations describe overall patterns. Local explanations describe one prediction. Reviewers compared feature rankings across hospitals. Different rankings prompted a data quality review. Explanations alone do not establish causation.

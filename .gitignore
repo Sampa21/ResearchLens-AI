@@ -1,0 +1,66 @@
+# Local libraries, uploads and extracted data
+.local_library/
+uploads/
+documents/
+papers/
+demo_papers/
+*.pdf
+*.txt
+!requirements.txt
+!sample_data/*.txt
+*.sqlite*
+*.db*
+*.faiss
+*.index
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Model downloads
+models/
+*.safetensors
+*.bin
+*.pt
+*.onnx
+*.gguf
+*.part
+
+# Results, traces and local experiments
+evaluation/
+benchmark/
+exports/
+*.jsonl
+*.json
+!thresholds.json
+*.csv
+*.log
+*.html
+*.zip
+*.bak
+
+# Credentials and local configuration
+.env
+.env.*
+.streamlit/*
+!.streamlit/config.toml
+secrets.toml
+*.pem
+*.key
+
+# Python and development tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+htmlcov/
+dist/
+build/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

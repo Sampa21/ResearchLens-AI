@@ -1,0 +1,2 @@
+Synthetic demonstration document. Unpublished.
+The malware detection study used static file metadata to classify samples. We trained on older files and tested on newer files to approximate deployment. The random forest missed fewer malicious files than the linear baseline but generated more false alarms. The study excluded packed files, limiting coverage.
